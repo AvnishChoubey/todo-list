@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    margin-left: 20px;
+    margin-right: 15px;
+    font-family: Inter;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+h1 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    margin-bottom: 5%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+input, select{
+    border: 2px solid black;
+    height: 40px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    padding-left: 10px;
+}
+
+#task-name {
+    width: 35%;
+}
+
+#task-date {
+    width: 25%;
+}
+
+#task-priority {
+    width: 15%;
+}
+
+#add-btn {
+    background-color: black;
+    color: white;
+    width: 15%;
+    height: 40px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+#add-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+#today-tasks, #future-tasks, #completed-tasks {
+    margin-bottom: 5%;
+}
+
+ol {
+    list-style: none;            /* Remove default browser numbering */
+    counter-reset: item;         /* Initialize the counter */
+    padding: 0;                  /* Optional: remove default padding */
+}
+
+li {
+    border-radius: 5px;
+    counter-increment: item;     /* Increase counter for each list item */
+    display: flex;
+    font-size: 25px;
+    padding: 10px;
+    padding-top: 12px;
+    margin-top: 20px;
+}
+
+li::before {
+    content: counter(item)".\00a0";     /* Add the numbering */
+    text-align: right;                  /* Align numbers neatly */
+}
+
+#today-tasks li, #future-tasks li {
+    background-color: black;
+    color: white;
+}
+
+#completed-tasks li{
+    border: 2px solid black;
+}
+
+li > div {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+    text-align: center;
+}
+
+img {
+    cursor: pointer;
+}
